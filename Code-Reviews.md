@@ -1,1 +1,3 @@
-Coming soon...
+Members of the PSC are responsible for reviewing pull requests. According to the policies for [Granting and Revoking Commit Access](https://github.com/tethysplatform/tethys/wiki/Granting-and-Revoking-Commit-Access) the PSC may assign other members of the community to review pull requests. 
+
+Pull requests must pass all existing tests in order to be considered. New code must have accompanying tests that provide full coverage. If existing tests must be modified to pass then the pull request must provide an explanation of what tests were modified and why.
