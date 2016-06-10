@@ -2,3 +2,9 @@ The following pages outline the policies and procedures for developing Tethys Pl
 
 * [[Code Reviews|Code Reviews]]
 * [[Documentation Requirements|Documentation Requirements]]
+* [[Git Branch Practice|Git Branch Practice]]
+* [[Granting and Revoking Commit Access|Granting and Revoking Commit Access]]
+* [[Release Schedule and Proceedure|Release Schedule and Proceedure]]
+* [[Reviewing and Assigning Issues on GitHub|Reviewing and Assigning Issues on GitHub]]
+* [[Testing Requirements|Testing Requirements]]
+* [[Version Numbering|Version Numbering]]
