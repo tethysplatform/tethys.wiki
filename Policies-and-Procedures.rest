@@ -1,4 +1,4 @@
 The following pages outline the policies and procedures for developing Tethys Platform:
 
 * [[Code Reviews|Code Reviews]]
-* [[Another Page|Another Page]]
+* [[Documentation Requirements|Documentation Requirements]]
