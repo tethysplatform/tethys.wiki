@@ -1,3 +1,7 @@
 The Tethys wiki is used to describe the coding policies for and best practices for contributing to Tethys Platform.
 
-[[Code Reviews|Code Reviews]]
+[[Policies and Procedures|Policies and Procedures]]
+[[Development Installation|Development Installation]]
+[[Tethys Development Overview|Tethys Development Overview]]
+[[Docker Development|Docker Development]]
+[[Issuing Releases|Issuing Releases]]
