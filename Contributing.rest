@@ -1,0 +1,12 @@
+Contributing
+============
+
+We encourage contributions to Tethys Platform. We follow the "fork-pull" Git workflow:
+
+1. **Fork** the repository on GitHub.
+2. **Clone** your forked version onto your machine.
+3. **Commit** any changes to the ``dev`` branch.
+4. **Push** the changes back to your fork.
+5. Submit a **Pull Request** on GitHub so we can review your changes.
+
+Be sure to follow the guidelines and coding standards on this wiki when you are contributing.
