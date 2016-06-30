@@ -1,6 +1,7 @@
 The Tethys wiki is used to describe the coding policies for and best practices for contributing to Tethys Platform.
 
 * [[Policies and Procedures|Policies and Procedures]]
+    * [[Contributing|Contributing]]
     * [[Code Reviews|Code Reviews]]
     * [[Documentation Requirements|Documentation Requirements]]
     * [[Git Branch Practice|Git Branch Practice]]
