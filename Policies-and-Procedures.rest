@@ -1,5 +1,6 @@
 The following pages outline the policies and procedures for developing Tethys Platform:
 
+* [[Contributing|Contributing]]
 * [[Code Reviews|Code Reviews]]
 * [[Documentation Requirements|Documentation Requirements]]
 * [[Git Branch Practice|Git Branch Practice]]
