@@ -1,1 +1,0 @@
-One of the requirements that will be checked when reviewing contributions is sufficient documentation of the features being added. Documentation exists in the ``docs`` directory and in the documentation strings of classes and methods.
