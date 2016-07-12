@@ -10,11 +10,21 @@ All of the Tethys Gizmos reside in the `tethys_gizmo <https://github.com/tethysp
     tethys_gizmos/
       |-- gizmo_options/
       |-- lib/
-      |-- static/
-      |-- templates/
+      |-- static/tethys_gizmos/
+            |-- css/
+            |-- images/
+            |-- js/
+            |-- kml/
+            |-- less/
+            |-- vendor/
+      |-- templates/tethys_gizmos/
+            |-- gizmo_showcase/
+            |-- gizmos/
       |-- templatetags/
+            |-- tethys_gizmos.py
       |-- views/
-      |-- __init__.py
+            |-- gizmos/
+            |-- gizmos_showcase.py
       |-- admin.py
       |-- context_processors.py
       |-- gizmo_dependencies.py
