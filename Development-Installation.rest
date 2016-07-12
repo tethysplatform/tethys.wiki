@@ -64,14 +64,14 @@ a. If you have an existing installation of Tethys in `/usr/lib/tethys`, you shou
 
     $ sudo rm -rf /usr/lib/tethys
 
-b. Create a :term:`Python virtual environment` and activate it::
+b. Create a `Python virtual environment` and activate it::
 
     $ sudo mkdir -p /usr/lib/tethys
     $ sudo chown `whoami` /usr/lib/tethys
     $ virtualenv --no-site-packages /usr/lib/tethys
     $ . /usr/lib/tethys/bin/activate
 
-c. Create a symbolic link from the :file:`tethys` source code you downloaded to the default location::
+c. Create a symbolic link from the `tethys` source code you downloaded to the default location::
 
     $ ln -s ~/tethysdev/tethys /usr/lib/tethys/src
 
@@ -95,37 +95,37 @@ f. Restart the Python virtual environment::
 
 a. Initialize the Tethys Software Suite Docker containers with the default parameters:
 
-  ::
+    ::
 
-    $ tethys docker init -d
+        $ tethys docker init -d
 
-  Here are the default passwords that you will need to know to finish setup:
+    Here are the default passwords that you will need to know to finish setup:
 
-  PostGIS Database User Passwords:
+    PostGIS Database User Passwords:
 
-  * **tethys_default**: pass
-  * **tethys_db_manager**: pass
-  * **tethys_super**: pass
+    * **tethys_default**: pass
+    * **tethys_db_manager**: pass
+    * **tethys_super**: pass
 
-  Geoserver Username and Password:
+    Geoserver Username and Password:
 
-  * **admin**: geoserver
+    * **admin**: geoserver
 
-  52 North WPS Username and Password:
+    52 North WPS Username and Password:
 
-  * **wps**: wps
+    * **wps**: wps
 
 b. Start the Docker containers:
 
-  ::
+    ::
 
-      $ tethys docker start
+        $ tethys docker start
 
-  **NOTE:**
+    **NOTE:**
 
     Although each Docker container appears to start instantaneously, it may take several minutes for the started containers to be fully up and running.
 
-  **TIP:**
+    **TIP:**
 
     You can start and stop individual containers using the ``container`` option:
 
