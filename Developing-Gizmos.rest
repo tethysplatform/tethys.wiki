@@ -5,7 +5,20 @@ Structure of Gizmo Module
 
 All of the Tethys Gizmos reside in the `tethys_gizmo <https://github.com/tethysplatform/tethys/tree/dev/tethys_gizmos>`_ module of the main `tethys <https://github.com/tethysplatform/tethys/tree/dev>`_ repository. It is organized as follows:
 
+::
 
+    tethys_gizmos/
+      |-- gizmo_options/
+      |-- lib/
+      |-- static/
+      |-- templates/
+      |-- templatetags/
+      |-- views/
+      |-- __init__.py
+      |-- admin.py
+      |-- context_processors.py
+      |-- gizmo_dependencies.py
+      |-- urls.py
 
 Anatomy of a Gizmo
 ==================
