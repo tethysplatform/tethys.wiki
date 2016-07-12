@@ -1,0 +1,12 @@
+**Last Updated:** July 13, 2106
+
+Structure of Gizmo Module
+=========================
+
+Anatomy of a Gizmo
+==================
+
+Tips for Creating New Gizmos
+============================
+
+
