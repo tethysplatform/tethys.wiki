@@ -7,12 +7,12 @@
 1. Install the Dependencies
 ---------------------------
 
-Complete steps 1-2 from the normal installation instructions: `http://docs.tethysplatform.org/en/dev/installation.html`_.
+Complete steps 1-2 from the normal installation instructions: http://docs.tethysplatform.org/en/dev/installation.html.
 
 2. Create Project Directory
 ---------------------------
 
-Create a project directory for the Tethys source code in a convenient location. This will be the directory you will work out of. For this tutorial, the directory will be called :file:`tethysdev` and it will be located in the home directory. Also, create a directory inside your project directory called :file:`apps` for any Tethys app projects you work on during development of Tethys.
+Create a project directory for the Tethys source code in a convenient location. This will be the directory you will work out of. For this tutorial, the directory will be called `tethysdev` and it will be located in the home directory. Also, create a directory inside your project directory called `apps` for any Tethys app projects you work on during development of Tethys.
 
 ::
 
@@ -47,6 +47,13 @@ A brief explanation of each directory is provided below. For more details about 
 * **tethys**: The main Django site project for Tethys. Most of the source for tethys platform is contained in this project.
 * **tethys_dataset_services**: A Python module providing an interface with CKAN, HydroShare, and GeoServer that was made a separate Python module to allow it's use by web services external to Tethys Platform installations.
 * **tethys_docker**: The Dockerfiles that can be used to create the Tethys Docker images.
+
+It is likely that you will be working in a branch other than the master branch. To switch branches change into the source directory and use the ``git checkout <branch>`` command. For example:
+
+::
+
+    $ cd tethys
+    $ git checkout dev
 
 4. Create Virtual Environment and Install Tethys Platform
 ---------------------------------------------------------
