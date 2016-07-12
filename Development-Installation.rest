@@ -137,89 +137,10 @@ b. Start the Docker containers:
         # Start two containers
         $ tethys docker start -c postgis geoserver
 
-6. Create Settings File and Configure Settings
-----------------------------------------------
+6. Finish Installation as Normal
+--------------------------------
 
-Create a new settings file for your Tethys Platform installation using the :command:`tethys` :doc:`../../tethys_sdk/tethys_cli`. Execute the following command in the terminal::
-
-    $ tethys gen settings -d /usr/lib/tethys/src/tethys_apps
-
-This will create a file called :file:`settings.py` in the directory :file:`/usr/lib/tethys/src/tethys_apps`. Because your source code has been symbolically linked to this location, the :file:`settings.py` file will also be located in :file:`~/tethysdev/tethys/tethys_apps`. There are a few settings that need to be configured in this file.
-
-Open the :file:`settings.py` file that you just created from your source code location(:file:`~/tethysdev/tethys/tethys_apps/settings.py`) in a text editor and modify the following settings appropriately.
-
-a. Run the following command to obtain the host and port for Docker running the database (PostGIS). You will need these in the following steps:
-
-  ::
-
-    $ tethys docker ip
-
-b. Replace the password for the main Tethys Portal database, **tethys_default**, with the password you created in the previous step. Also make sure that the host and port match those given from the ``tethys docker ip`` command (PostGIS). This is done by changing the values of the PASSWORD, HOST, and PORT parameters of the DATABASES setting:
-
-  ::
-
-    DATABASES = {
-      'default': {
-          'ENGINE': 'django.db.backends.postgresql_psycopg2',
-          'NAME': 'tethys_default',
-          'USER': 'tethys_default',
-          'PASSWORD': 'pass',
-          'HOST': 'localhost',
-          'PORT': '5435'
-          }
-    }
-
-c. Find the TETHYS_DATABASES setting near the bottom of the file and set the PASSWORD parameters with the passwords that you created in the previous step. If necessary, also change the HOST and PORT to match the host and port given by the ``tethys docker ip`` command for the database (PostGIS)::
-
-    TETHYS_DATABASES = {
-        'tethys_db_manager': {
-            'NAME': 'tethys_db_manager',
-            'USER': 'tethys_db_manager',
-            'PASSWORD': 'pass',
-            'HOST': '127.0.0.1',
-            'PORT': '5435'
-        },
-        'tethys_super': {
-            'NAME': 'tethys_super',
-            'USER': 'tethys_super',
-            'PASSWORD': 'pass',
-            'HOST': '127.0.0.1',
-            'PORT': '5435'
-        }
-    }
-
-
-d. Save your changes and close the :file:`settings.py` file.
-
-7. Create Database Tables
--------------------------
-
-Execute the :command:`tethys manage syncdb` command from the Tethys :doc:`../../tethys_sdk/tethys_cli` to create the database tables. In the terminal::
-
-    $ tethys manage syncdb
-
-.. important::
-
-  When prompted to create a system administrator enter 'yes'. Take note of the username and password, as this will be the user you use to manage your Tethys Portal.
-
-8. Start up the Django Development Server
------------------------------------------
-
-You are now ready to start the development server and view your instance of Tethys Platform. The website that is provided with Tethys Platform is called Tethys Portal. In the terminal, execute the following command from the Tethys :doc:`../../tethys_sdk/tethys_cli`::
-
-    $ tethys manage start
-
-Open `<http://localhost:8000/>`_ in a new tab in your web browser and you should see the default Tethys Portal landing page.
-
-.. figure:: ../../images/tethys_portal_landing.png
-    :width: 650px
-
-9. Web Admin Setup
-------------------
-
-You are now ready to configure your Tethys Platform installation using the web admin interface. Follow the :doc:`../../installation/web_admin_setup` tutorial to finish setting up your Tethys Platform.
-
-
+Finish the installation by following steps 6-9 of the normal `installation instructions <http://docs.tethysplatform.org/en/dev/installation.html>`_.
 
 
 
