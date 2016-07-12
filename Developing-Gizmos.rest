@@ -3,6 +3,10 @@
 Structure of Gizmo Module
 =========================
 
+All of the Tethys Gizmos reside in the `tethys_gizmo <https://github.com/tethysplatform/tethys/tree/dev/tethys_gizmos>`_ module of the main `tethys <https://github.com/tethysplatform/tethys/tree/dev>` repository. It is organized as follows:
+
+
+
 Anatomy of a Gizmo
 ==================
 
