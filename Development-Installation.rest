@@ -58,9 +58,9 @@ It is likely that you will be working in a branch other than the master branch. 
 4. Create Virtual Environment and Install Tethys Platform
 ---------------------------------------------------------
 
-Many of the Tethys commandline utilities depend on Tethys being installed in a default location: :file:`/usr/lib/tethys/src` for unix environments. This location is not ideal for development, so instead you will create a symbolic link from where you downloaded the source to the default location. The virtual environment will also be installed in the default location.
+Many of the Tethys command line utilities depend on Tethys being installed in a default location: `/usr/lib/tethys/src` for unix environments. This location is not ideal for development, so instead you will create a symbolic link from where you downloaded the source to the default location. The virtual environment will also be installed in the default location.
 
-a. If you have an existing installation of Tethys in :file:`/usr/lib/tethys`, you should delete it::
+a. If you have an existing installation of Tethys in `/usr/lib/tethys`, you should delete it::
 
     $ sudo rm -rf /usr/lib/tethys
 
@@ -121,11 +121,11 @@ b. Start the Docker containers:
 
       $ tethys docker start
 
-  .. note::
+  **NOTE:**
 
     Although each Docker container appears to start instantaneously, it may take several minutes for the started containers to be fully up and running.
 
-  .. tip::
+  **TIP:**
 
     You can start and stop individual containers using the ``container`` option:
 
