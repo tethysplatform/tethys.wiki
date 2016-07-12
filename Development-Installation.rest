@@ -7,7 +7,7 @@
 1. Install the Dependencies
 ---------------------------
 
-Complete steps 1-2 from the normal installation instructions: http://docs.tethysplatform.org/en/dev/installation.html.
+Complete steps 1-2 from the normal `installation instructions <http://docs.tethysplatform.org/en/dev/installation.html>`_.
 
 2. Create Project Directory
 ---------------------------
