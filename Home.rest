@@ -11,6 +11,4 @@ The Tethys wiki is used to describe the coding policies for and best practices f
     * [[Testing Requirements|Testing Requirements]]
     * [[Version Numbering|Version Numbering]]
 * [[Development Installation|Development Installation]]
-* [[Tethys Development Overview|Tethys Development Overview]]
-* [[Docker Development|Docker Development]]
 * [[Issuing Releases|Issuing Releases]]
