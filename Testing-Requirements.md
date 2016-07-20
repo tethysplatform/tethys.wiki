@@ -4,6 +4,8 @@ For pull requests to be approved they must meet the following testing requiremen
  - Additional tests must be written to test any new code
  - The percent of test coverage (as measured by the coverage report) must increase (or at least not decrease)
 
+Testing code exists in the [tests](https://github.com/tethysplatform/tethys/tree/dev/tests) directory and is organized into [unit_tests](https://github.com/tethysplatform/tethys/tree/dev/tests/unit_tests) and [gui_tests](https://github.com/tethysplatform/tethys/tree/dev/tests/gui_tests).
+
 Follow these steps to run tests:
 
  1. activate tethys Python environment
