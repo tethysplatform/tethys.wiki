@@ -37,6 +37,7 @@ DATABASES = {
 (tethsy)$ tethys test -u
 ```
  - to run just the gui tests:
+```
 (tethys)$ tethys test -g
 ```
  - to output a coverage report to the console:
