@@ -47,7 +47,7 @@ DATABASES = {
  - to output an HTML formatted coverage report:
 ```
 (tethys)$ tethys tests -C
-```
+```  
 
 NOTE: I don't have instructions for setting up a headless browser in Ubuntu yet. Gui tests may not work without the proper browser configuration. Until I can provide instructions for setting up a standardized testing browser environment I recommend just running unit tests with coverage:
 ```
