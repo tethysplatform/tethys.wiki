@@ -8,15 +8,15 @@ Testing code exists in the [tests](https://github.com/tethysplatform/tethys/tree
 
 Follow these steps to run tests:
 
- 1. activate tethys Python environment
+1. activate tethys Python environment
 ```
 $ . /usr/lib/tethys/bin/activate
 ```
- 2. use pip to install selenium and coverage
+2. use pip to install selenium and coverage
 ```
 (tethys)$ pip install selenium coverage
 ```
- 3. in settings.py change the tethys_default database user to tethys_super
+3. in settings.py change the tethys_default database user to tethys_super
 ```
 DATABASES = {
     'default': {
@@ -29,7 +29,7 @@ DATABASES = {
     }
 }
 ```
- 4. use the tethys command line tools to run the tests:
+4. use the tethys command line tools to run the tests:
   - to run all tests:
 ```
 (tethys)$ tethys test
