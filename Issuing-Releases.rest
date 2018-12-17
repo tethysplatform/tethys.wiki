@@ -7,7 +7,7 @@ This article provides an overview of the procedure that should be followed to is
 
 Checkout the commit that will be used for the release (often the HEAD of `master`).
 
-1. Update Version References
+2. Update Version References
 ============================
 
 a. Setup.py
@@ -26,18 +26,17 @@ c. README
 
     You may only need to update the version in one place since we started using `pbr`.
 
-
-1. Commit and Tag
+3. Commit and Tag
 =================
 
 Commit the version changes and tag the commit using pattern `X.Y.Z`.
 
-1. Push to new branch and submit PR to `release`
+4. Push to new branch and submit PR to `release`
 ================================================
 
 Push the tagged commit to a new branch (not `master`) and then submit a PR to the `release` branch.
 
-1. Merge
+5. Merge
 ========
 
 Once checks have finished and concerns have been resolved, merge into `release`.
