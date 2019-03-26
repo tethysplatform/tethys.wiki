@@ -7,7 +7,7 @@ To develop the documentation, you'll need to build the `tethys-docs` conda envir
 ::
 
     $ cd docs
-    $ conda env create -f docs-environment.yml
+    $ conda env create -f docs_environment.yml
 
 To build the documentation, activate the `tethys-docs` environment and use the make file provided by Sphinx. From the docs directory:
 
