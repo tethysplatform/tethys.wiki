@@ -2,7 +2,7 @@
 
 **IMPORTANT:**
 
-  Tethys Platform is built on the Python web framework Django. If you are not familiar with Django development, it is required that you read and complete all of the tutorials in the **First Steps** section of the `Django Documentation <https://docs.djangoproject.com/en/1.9/>`_ before embarking on Tethys Platform development.
+  Tethys Platform is built on the Python web framework Django. If you are not familiar with Django development, it is required that you read and complete all of the tutorials in the **First Steps** section of the `Django Documentation <https://docs.djangoproject.com/en/3.2/>`_ before embarking on Tethys Platform development.
 
 1. Install the Dependencies
 ---------------------------
