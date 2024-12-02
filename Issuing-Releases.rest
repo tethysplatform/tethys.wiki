@@ -1,42 +1,20 @@
-**Last Updated:** December 2018
+**Last Updated:** December 2024
 
 This article provides an overview of the procedure that should be followed to issue new releases of Tethys Platform.
 
 1. Checkout Release Candidate Commit
 ====================================
 
-Checkout the commit that will be used for the release (often the HEAD of `master`).
+Checkout the commit that will be used for the release (often the HEAD of `main`).
 
 2. Update Version References
 ============================
 
-a. Setup.py
-
-  Update the version parameter in the `setup.py` file if it was not done already.
-
-b. Documentation
-
-  Update the version number in the `docs/conf.py` and all documentation pages that are applicable (e.g.: `docs/index.rst`). Do a search for the version number on the entire `docs` directory to find other places where the version number needs updating or phrasing needs to be changed to refer to the older version in past tense.
-
-c. README
-
-  Update the version number in the README if necessary.
-
 .. note::
 
-    You may only need to update the version in one place since we started using `pbr`.
+    Version references are all dynamic and are computed by `setuptools_scm`.
 
-3. Commit and Tag
-=================
+3. Create Release (and Tag) on GitHub
+=====================================
 
-Commit the version changes and tag the commit using pattern `X.Y.Z`.
-
-4. Push to new branch and submit PR to `release`
-================================================
-
-Push the tagged commit to a new branch (not `master`) and then submit a PR to the `release` branch.
-
-5. Merge
-========
-
-Once checks have finished and concerns have been resolved, merge into `release`.
+Using the GitHub `Release` interface create a new release using the format `X.Y.Z`.
