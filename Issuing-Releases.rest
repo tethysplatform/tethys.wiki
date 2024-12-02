@@ -17,4 +17,11 @@ Checkout the commit that will be used for the release (often the HEAD of `main`)
 3. Create Release (and Tag) on GitHub
 =====================================
 
-Using the GitHub `Release` interface create a new release using the format `X.Y.Z`.
+Using the GitHub `Release` interface create a new release .
+
+- Select `Draft a new release`
+- Add release number using the format `X.Y.Z` and select `Create new tag: <X.Y.Z> on publish`
+- Click to `Generate release notes`
+- Review all release note merge requests and ensure they are tagged with the correct labels to be categorized appropriately
+- Select `Set as the latest release` and `Create a discussion for this release`
+- Click `Publish Release`
